@@ -1,0 +1,301 @@
+.projects {
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    padding: 120px 8%;
+
+    background: #050505;
+
+}
+
+
+
+/* TITULO */
+
+.projects-title {
+
+    text-align: center;
+
+    margin-bottom: 70px;
+
+}
+
+
+.projects-title p {
+
+    color: #777;
+
+    font-size: 1.1rem;
+
+}
+
+
+.projects-title h2 {
+
+    color: white;
+
+    font-size: 3.5rem;
+
+    margin-top: 10px;
+
+}
+
+
+
+/* CONTAINER */
+
+.projects-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+}
+
+
+
+/* CARD */
+
+.project-card {
+
+
+    background: rgba(255, 255, 255, .04);
+
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+
+    border-radius: 25px;
+
+
+    overflow: hidden;
+
+
+    transition: .3s;
+
+
+}
+
+
+
+/* IMAGEM */
+
+.project-image {
+
+
+    height: 180px;
+
+
+    background: #111;
+
+
+    display: flex;
+
+
+    justify-content: center;
+
+
+    align-items: center;
+
+
+}
+
+
+
+.project-image span {
+
+
+    font-size: 5rem;
+
+
+    font-weight: bold;
+
+
+    color: rgba(255, 255, 255, .1);
+
+
+}
+
+
+
+/* TEXTO */
+
+.project-content {
+
+
+    padding: 25px;
+
+
+}
+
+
+
+.project-content h3 {
+
+
+    color: white;
+
+
+    font-size: 1.5rem;
+
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+.project-content p {
+
+
+    color: #999;
+
+
+    line-height: 1.6;
+
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+.project-content small {
+
+
+    color: #777;
+
+
+}
+
+
+
+/* BOTÕES */
+
+.project-buttons {
+
+
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+
+}
+
+
+
+.project-buttons a {
+
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+
+    padding: 10px 15px;
+
+
+    border-radius: 20px;
+
+
+    border: 1px solid white;
+
+
+    color: white;
+
+
+    font-size: .9rem;
+
+
+    transition: .3s;
+
+
+}
+
+
+
+.project-buttons a:hover {
+
+
+    background: white;
+
+
+    color: black;
+
+
+}
+
+
+
+/* HOVER CARD */
+
+.project-card:hover {
+
+
+    border-color: white;
+
+
+    box-shadow:
+
+        0 0 40px rgba(255, 255, 255, .08);
+
+
+}
+
+
+
+/* RESPONSIVO */
+
+@media(max-width:1000px) {
+
+
+    .projects-container {
+
+
+        grid-template-columns: repeat(2, 1fr);
+
+
+    }
+
+
+}
+
+
+
+@media(max-width:700px) {
+
+
+    .projects-title h2 {
+
+
+        font-size: 2.5rem;
+
+
+    }
+
+
+
+    .projects-container {
+
+
+        grid-template-columns: 1fr;
+
+
+    }
+
+
+}

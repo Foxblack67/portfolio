@@ -1,0 +1,220 @@
+.about {
+
+    min-height: 100vh;
+
+    background: #000;
+
+    color: white;
+
+    padding: 120px 10%;
+
+}
+
+
+
+.about-header p {
+
+    color: #777;
+
+    letter-spacing: 4px;
+
+    font-size: 14px;
+
+}
+
+
+
+.about-header h2 {
+
+    font-size: 70px;
+
+    margin-top: 15px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+}
+
+
+
+.about-header span {
+
+    color: #777;
+
+}
+
+
+
+
+
+.about-grid {
+
+    margin-top: 60px;
+
+    display: grid;
+
+    grid-template-columns: 350px 1fr;
+
+    gap: 40px;
+
+}
+
+
+
+
+
+.fox-card,
+.about-box {
+
+    background: #080808;
+
+    border: 1px solid #222;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    transition: .3s;
+
+}
+
+
+
+
+
+.fox-card:hover,
+.about-box:hover {
+
+    border-color: white;
+
+}
+
+
+
+
+
+.fox-icon {
+
+    font-size: 70px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+
+
+.fox-card h3,
+.about-box h3 {
+
+    font-size: 28px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+
+
+.fox-card p,
+.about-box p {
+
+    color: #aaa;
+
+    line-height: 1.7;
+
+}
+
+
+
+
+
+.about-skills {
+
+    margin-top: 50px;
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+
+
+
+
+.about-skills div {
+
+    flex: 1;
+
+    background: #080808;
+
+    border: 1px solid #222;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    transition: .3s;
+
+}
+
+
+
+
+
+.about-skills svg {
+
+    font-size: 30px;
+
+}
+
+
+
+
+
+.about-skills span {
+
+    color: #ddd;
+
+}
+
+
+
+
+
+@media(max-width:900px) {
+
+
+    .about-header h2 {
+
+        font-size: 45px;
+
+    }
+
+
+
+    .about-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+
+    .about-skills {
+
+        flex-direction: column;
+
+    }
+
+}

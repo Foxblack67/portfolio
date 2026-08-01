@@ -1,0 +1,198 @@
+.skills {
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    padding: 120px 8%;
+
+    background: #050505;
+
+}
+
+
+
+/* TITULO */
+
+.skills-title {
+
+    text-align: center;
+
+    margin-bottom: 70px;
+
+}
+
+
+.skills-title p {
+
+    color: #777;
+
+    font-size: 1.1rem;
+
+}
+
+
+.skills-title h2 {
+
+    margin-top: 10px;
+
+    color: white;
+
+    font-size: 3.5rem;
+
+}
+
+
+.skills-title span {
+
+    color: #777;
+
+}
+
+
+
+/* GRID */
+
+.skills-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 30px;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+}
+
+
+
+/* CARD */
+
+.skill-card {
+
+
+    height: 180px;
+
+
+    background: rgba(255, 255, 255, .04);
+
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+
+    border-radius: 25px;
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    align-items: center;
+
+
+    justify-content: center;
+
+
+    transition: .3s;
+
+
+}
+
+
+
+.skill-icon {
+
+
+    font-size: 55px;
+
+    color: white;
+
+    margin-bottom: 20px;
+
+
+}
+
+
+
+.skill-card h3 {
+
+
+    color: white;
+
+    font-size: 1.2rem;
+
+
+}
+
+
+
+.skill-card:hover {
+
+
+    background: white;
+
+
+    box-shadow: 0 0 40px rgba(255, 255, 255, .15);
+
+
+}
+
+
+
+.skill-card:hover .skill-icon,
+.skill-card:hover h3 {
+
+
+    color: black;
+
+
+}
+
+
+
+/* RESPONSIVO */
+
+@media(max-width:1000px) {
+
+
+    .skills-container {
+
+
+        grid-template-columns: repeat(2, 1fr);
+
+
+    }
+
+
+}
+
+
+
+@media(max-width:600px) {
+
+
+    .skills-title h2 {
+
+
+        font-size: 2.5rem;
+
+
+    }
+
+
+
+    .skills-container {
+
+
+        grid-template-columns: 1fr;
+
+
+    }
+
+
+}

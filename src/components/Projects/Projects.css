@@ -12,6 +12,8 @@
 
 
 
+
+
 /* TITULO */
 
 .projects-title {
@@ -23,13 +25,17 @@
 }
 
 
+
 .projects-title p {
 
     color: #777;
 
     font-size: 1.1rem;
 
+    letter-spacing: 2px;
+
 }
+
 
 
 .projects-title h2 {
@@ -40,7 +46,11 @@
 
     margin-top: 10px;
 
+    font-weight: 900;
+
 }
+
+
 
 
 
@@ -62,6 +72,8 @@
 
 
 
+
+
 /* CARD */
 
 .project-card {
@@ -79,10 +91,32 @@
     overflow: hidden;
 
 
-    transition: .3s;
+    transition: .35s;
 
 
 }
+
+
+
+
+
+.project-card:hover {
+
+
+    transform: translateY(-10px);
+
+
+    border-color: white;
+
+
+    box-shadow: 0 20px 50px rgba(255, 255, 255, .12);
+
+
+}
+
+
+
+
 
 
 
@@ -123,6 +157,10 @@
 
 
 }
+
+
+
+
 
 
 
@@ -180,6 +218,10 @@
 
 
 
+
+
+
+
 /* BOTÕES */
 
 .project-buttons {
@@ -187,9 +229,14 @@
 
     display: flex;
 
+
     gap: 15px;
 
+
     margin-top: 25px;
+
+
+    flex-wrap: wrap;
 
 
 }
@@ -201,7 +248,9 @@
 
     display: flex;
 
+
     align-items: center;
+
 
     gap: 8px;
 
@@ -219,6 +268,9 @@
 
 
     font-size: .9rem;
+
+
+    text-decoration: none;
 
 
     transition: .3s;
@@ -241,26 +293,24 @@
 
 
 
-/* HOVER CARD */
-
-.project-card:hover {
-
-
-    border-color: white;
-
-
-    box-shadow:
-
-        0 0 40px rgba(255, 255, 255, .08);
-
-
-}
 
 
 
-/* RESPONSIVO */
+
+
+/* TABLET */
 
 @media(max-width:1000px) {
+
+
+    .projects {
+
+
+        padding: 100px 5%;
+
+
+    }
+
 
 
     .projects-container {
@@ -272,17 +322,55 @@
     }
 
 
+
 }
 
 
 
+
+
+
+
+
+/* CELULAR */
+
 @media(max-width:700px) {
+
+
+    .projects {
+
+
+        padding: 90px 20px;
+
+
+    }
+
+
+
+    .projects-title {
+
+
+        margin-bottom: 40px;
+
+
+    }
+
 
 
     .projects-title h2 {
 
 
-        font-size: 2.5rem;
+        font-size: 2.3rem;
+
+
+    }
+
+
+
+    .projects-title p {
+
+
+        font-size: .9rem;
 
 
     }
@@ -293,6 +381,79 @@
 
 
         grid-template-columns: 1fr;
+
+
+        gap: 20px;
+
+
+    }
+
+
+
+    .project-card {
+
+
+        border-radius: 20px;
+
+
+    }
+
+
+
+    .project-image {
+
+
+        height: 150px;
+
+
+    }
+
+
+
+    .project-image span {
+
+
+        font-size: 4rem;
+
+
+    }
+
+
+
+    .project-content {
+
+
+        padding: 20px;
+
+
+    }
+
+
+
+    .project-content h3 {
+
+
+        font-size: 1.3rem;
+
+
+    }
+
+
+
+    .project-buttons {
+
+
+        flex-direction: column;
+
+
+    }
+
+
+
+    .project-buttons a {
+
+
+        justify-content: center;
 
 
     }

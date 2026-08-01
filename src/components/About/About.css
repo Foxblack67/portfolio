@@ -12,6 +12,8 @@
 
 
 
+
+
 .about-header p {
 
     color: #777;
@@ -21,6 +23,8 @@
     font-size: 14px;
 
 }
+
+
 
 
 
@@ -35,6 +39,8 @@
     letter-spacing: 3px;
 
 }
+
+
 
 
 
@@ -87,6 +93,8 @@
 .about-box:hover {
 
     border-color: white;
+
+    transform: translateY(-5px);
 
 }
 
@@ -172,6 +180,18 @@
 
 
 
+.about-skills div:hover {
+
+    border-color: white;
+
+    transform: translateY(-5px);
+
+}
+
+
+
+
+
 .about-skills svg {
 
     font-size: 30px;
@@ -192,7 +212,19 @@
 
 
 
+
+
+/* Tablet */
+
 @media(max-width:900px) {
+
+
+    .about {
+
+        padding: 100px 5%;
+
+    }
+
 
 
     .about-header h2 {
@@ -207,6 +239,8 @@
 
         grid-template-columns: 1fr;
 
+        gap: 25px;
+
     }
 
 
@@ -216,5 +250,90 @@
         flex-direction: column;
 
     }
+
+}
+
+
+
+
+
+
+
+/* Celular */
+
+@media(max-width:600px) {
+
+
+    .about {
+
+        padding: 90px 20px;
+
+    }
+
+
+
+    .about-header p {
+
+        font-size: 12px;
+
+        letter-spacing: 3px;
+
+    }
+
+
+
+    .about-header h2 {
+
+        font-size: 34px;
+
+        letter-spacing: 1px;
+
+    }
+
+
+
+    .fox-card,
+    .about-box {
+
+        padding: 25px;
+
+        border-radius: 20px;
+
+    }
+
+
+
+    .fox-icon {
+
+        font-size: 55px;
+
+    }
+
+
+
+    .fox-card h3,
+    .about-box h3 {
+
+        font-size: 22px;
+
+    }
+
+
+
+    .fox-card p,
+    .about-box p {
+
+        font-size: 15px;
+
+    }
+
+
+
+    .about-skills div {
+
+        padding: 20px;
+
+    }
+
 
 }

@@ -12,6 +12,8 @@
 
 
 
+
+
 /* TITULO */
 
 .contact-title {
@@ -23,13 +25,17 @@
 }
 
 
+
 .contact-title p {
 
     color: #777;
 
     font-size: 1.1rem;
 
+    letter-spacing: 2px;
+
 }
+
 
 
 .contact-title h2 {
@@ -40,7 +46,13 @@
 
     margin-top: 10px;
 
+    font-weight: 900;
+
 }
+
+
+
+
 
 
 
@@ -64,6 +76,10 @@
 
 
 
+
+
+
+
 /* INFORMAÇÕES */
 
 .contact-info {
@@ -71,6 +87,7 @@
     max-width: 450px;
 
 }
+
 
 
 .contact-info h3 {
@@ -84,6 +101,7 @@
 }
 
 
+
 .contact-info p {
 
     color: #999;
@@ -93,6 +111,10 @@
     margin-bottom: 35px;
 
 }
+
+
+
+
 
 
 
@@ -124,6 +146,10 @@
 
 
 
+
+
+
+
 /* FORMULÁRIO */
 
 .contact-form {
@@ -144,11 +170,28 @@
 
     display: flex;
 
+
     flex-direction: column;
+
 
     gap: 20px;
 
+
+    transition: .3s;
+
 }
+
+
+
+.contact-form:hover {
+
+    border-color: white;
+
+}
+
+
+
+
 
 
 
@@ -179,7 +222,13 @@
 
     font-size: 1rem;
 
+
+    box-sizing: border-box;
+
+
 }
+
+
 
 
 
@@ -189,7 +238,10 @@
 
     border-color: white;
 
+
 }
+
+
 
 
 
@@ -198,6 +250,10 @@
     resize: none;
 
 }
+
+
+
+
 
 
 
@@ -237,6 +293,8 @@
 
 
 
+
+
 .contact-form button:hover {
 
 
@@ -250,9 +308,24 @@
 
 
 
-/* RESPONSIVO */
+
+
+
+
+
+/* TABLET */
 
 @media(max-width:900px) {
+
+
+    .contact {
+
+
+        padding: 100px 5%;
+
+
+    }
+
 
 
     .contact-container {
@@ -295,6 +368,119 @@
 
 
         font-size: 2.5rem;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+/* CELULAR */
+
+@media(max-width:600px) {
+
+
+    .contact {
+
+
+        padding: 90px 20px;
+
+
+    }
+
+
+
+    .contact-title {
+
+
+        margin-bottom: 40px;
+
+
+    }
+
+
+
+    .contact-title h2 {
+
+
+        font-size: 2.2rem;
+
+
+    }
+
+
+
+    .contact-title p {
+
+
+        font-size: .9rem;
+
+
+    }
+
+
+
+    .contact-info h3 {
+
+
+        font-size: 1.5rem;
+
+
+    }
+
+
+
+    .contact-info p {
+
+
+        font-size: 15px;
+
+
+    }
+
+
+
+    .contact-item {
+
+
+        font-size: .95rem;
+
+
+        flex-direction: column;
+
+
+        gap: 8px;
+
+
+    }
+
+
+
+    .contact-form {
+
+
+        padding: 25px;
+
+
+        border-radius: 20px;
+
+
+    }
+
+
+
+    .contact-form input,
+    .contact-form textarea {
+
+
+        font-size: .9rem;
 
 
     }

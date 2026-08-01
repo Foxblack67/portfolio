@@ -12,6 +12,8 @@
 
 
 
+
+
 /* TITULO */
 
 .skills-title {
@@ -23,13 +25,17 @@
 }
 
 
+
 .skills-title p {
 
     color: #777;
 
     font-size: 1.1rem;
 
+    letter-spacing: 2px;
+
 }
+
 
 
 .skills-title h2 {
@@ -40,7 +46,10 @@
 
     font-size: 3.5rem;
 
+    font-weight: 900;
+
 }
+
 
 
 .skills-title span {
@@ -48,6 +57,10 @@
     color: #777;
 
 }
+
+
+
+
 
 
 
@@ -66,6 +79,10 @@
     margin: auto;
 
 }
+
+
+
+
 
 
 
@@ -98,10 +115,15 @@
     justify-content: center;
 
 
-    transition: .3s;
+    transition: .35s;
+
+
+    cursor: pointer;
 
 
 }
+
+
 
 
 
@@ -110,12 +132,19 @@
 
     font-size: 55px;
 
+
     color: white;
+
 
     margin-bottom: 20px;
 
 
+    transition: .35s;
+
+
 }
+
+
 
 
 
@@ -124,10 +153,17 @@
 
     color: white;
 
+
     font-size: 1.2rem;
 
 
+    transition: .35s;
+
+
 }
+
+
+
 
 
 
@@ -137,10 +173,15 @@
     background: white;
 
 
-    box-shadow: 0 0 40px rgba(255, 255, 255, .15);
+    transform: translateY(-10px);
+
+
+    box-shadow: 0 20px 40px rgba(255, 255, 255, .15);
 
 
 }
+
+
 
 
 
@@ -155,9 +196,24 @@
 
 
 
-/* RESPONSIVO */
+
+
+
+
+
+
+/* TABLET */
 
 @media(max-width:1000px) {
+
+
+    .skills {
+
+
+        padding: 100px 5%;
+
+    }
+
 
 
     .skills-container {
@@ -173,13 +229,50 @@
 
 
 
+
+
+
+
+
+/* CELULAR */
+
 @media(max-width:600px) {
+
+
+    .skills {
+
+
+        padding: 90px 20px;
+
+
+    }
+
+
+
+    .skills-title {
+
+
+        margin-bottom: 40px;
+
+
+    }
+
+
+
+    .skills-title p {
+
+
+        font-size: .9rem;
+
+
+    }
+
 
 
     .skills-title h2 {
 
 
-        font-size: 2.5rem;
+        font-size: 2.3rem;
 
 
     }
@@ -190,6 +283,42 @@
 
 
         grid-template-columns: 1fr;
+
+
+        gap: 20px;
+
+
+    }
+
+
+
+    .skill-card {
+
+
+        height: 160px;
+
+
+        border-radius: 20px;
+
+
+    }
+
+
+
+    .skill-icon {
+
+
+        font-size: 45px;
+
+
+    }
+
+
+
+    .skill-card h3 {
+
+
+        font-size: 1rem;
 
 
     }

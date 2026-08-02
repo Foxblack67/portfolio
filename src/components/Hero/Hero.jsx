@@ -17,16 +17,11 @@ import { TypeAnimation } from "react-type-animation";
 import perfil from "./baixados.png";
 
 
-
 function Hero() {
-
 
     return (
 
-
         <section className="hero">
-
-
 
             <motion.div
 
@@ -48,35 +43,32 @@ function Hero() {
 
             >
 
-
-
                 <p className="welcome">
                     Olá, eu sou
                 </p>
 
 
-
-
                 <h1>
-
                     YHON <span>KENDER</span>
-
                 </h1>
 
 
-
-
                 <h2>
-
 
                     <TypeAnimation
 
                         sequence={[
 
-                            "Desenvolvedor Front-end",
+                            "Desenvolvedor Back-end",
                             2000,
 
-                            "Desenvolvedor React",
+                            "Desenvolvedor Node.js",
+                            2000,
+
+                            "Desenvolvedor C++",
+                            2000,
+
+                            "Desenvolvedor Java",
                             2000,
 
                             "Estudante de Ciência da Computação",
@@ -87,30 +79,21 @@ function Hero() {
 
                         ]}
 
-
                         speed={50}
 
                         repeat={Infinity}
 
-
                     />
-
 
                 </h2>
 
 
-
-
-
                 <p className="description">
 
-                    Desenvolvendo interfaces modernas,
-                    aplicações web e explorando novas tecnologias.
+                    Construindo soluções de software, APIs e aplicações modernas,
+                    com foco em desenvolvimento Back-end e boas práticas de programação.
 
                 </p>
-
-
-
 
 
                 <div className="buttons">
@@ -132,8 +115,6 @@ function Hero() {
 
 
                     </motion.a>
-
-
 
 
 
@@ -159,10 +140,7 @@ function Hero() {
 
 
 
-
-
                 <div className="techs">
-
 
                     <FaReact />
 
@@ -172,10 +150,7 @@ function Hero() {
 
                     <SiCplusplus />
 
-
                 </div>
-
-
 
 
 
@@ -183,9 +158,11 @@ function Hero() {
                 <div className="socials">
 
 
-                    <a href="https://github.com/Foxblack67"
+                    <a
+                        href="https://github.com/Foxblack67"
                         target="_blank"
-                        rel="noreferrer">
+                        rel="noreferrer"
+                    >
 
                         <FaGithub />
 
@@ -193,10 +170,11 @@ function Hero() {
 
 
 
-
-                    <a href="https://www.linkedin.com/in/yhonkenderdev/"
+                    <a
+                        href="https://www.linkedin.com/in/yhonkenderdev/"
                         target="_blank"
-                        rel="noreferrer">
+                        rel="noreferrer"
+                    >
 
                         <FaLinkedin />
 
@@ -206,10 +184,7 @@ function Hero() {
                 </div>
 
 
-
             </motion.div>
-
-
 
 
 
@@ -234,19 +209,15 @@ function Hero() {
                 </div>
 
 
-
             </div>
-
 
 
 
         </section>
 
-
     )
 
 }
-
 
 
 export default Hero;
